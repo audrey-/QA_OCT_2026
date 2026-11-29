@@ -44,9 +44,9 @@ public class Main {
 
         try {
             Android a = androids.get(10);
-            System.out.println("Телефон найден: " + a.color + " " + a.model);
-        } catch (IndexOutOfBoundsException e) {
-            System.out.println("Ошибка: " + e.getMessage());
+            System.out.println("Add a new phone");
+        } catch (Exception e) {
+            System.out.println("Exception: " + e.getMessage());
         } finally {
             System.out.println("Have a good day!");
         }
